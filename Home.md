@@ -12,5 +12,5 @@ These extension allow users to publish dataset metadata without uploading any fi
 
 # How to request resources from metadata only dataset
 
-If the dataset is metadata only, on a dataset page instead of resources will be displayed **Request data** button. From there user can filled up his name, email and comment about why he is requesting the data. The owner will be notified about the request, and can decide to share the data or reject the request.
+If the dataset is metadata only, on a dataset page instead of resources will be displayed **Request data** button. From there user can filled up his name, email and comment about why he is requesting the data. The maintainer of the dataset will be notified about the request, and can decide to share the data or reject the request.
 
