@@ -1,1 +1,1 @@
-Link to user request page can be found in user profile as **My requests**
+Link to user request page can be found in user profile as **My requests**. From there user can see all of the requests for data, for all of the datasets that he is maintainer. The user request page is divided in three section: New, Open and Archive. In the new section user can find all of the new requests for data. From there maintainer can replay or decline the requests. If user choose to replay, there is an option to attach file from where maintainer can attach resources.
