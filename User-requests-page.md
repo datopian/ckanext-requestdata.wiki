@@ -1,1 +1,1 @@
-User requests page
+Link to user request page can be found in user profile as **My requests**
