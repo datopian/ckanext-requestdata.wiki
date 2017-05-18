@@ -6,6 +6,10 @@ Link to organization request page can be found in organization home page as Requ
   
 In the new section organization admin can find all of the new requests for data. From there organization admin can replay or decline the requests. If organization admin choose to replay, there is an option to attach file from where maintainer can attach resources. Also, there is option to filter the datasets by maintainer.  
 
+### Filter datasets by maintainer
+
+There is option available for organization admin to filter the datasets by maintainer. Organization admin can choose from which maintainer datasets will be displayed.
+
 ### Open section
   
 After replaying, the request is moved to the open section from where organization admin can choose if the dataset has been shared or not. 
