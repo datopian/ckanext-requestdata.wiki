@@ -30,18 +30,18 @@ Set these flag to True only for Hdx portal
 hdx_portal = False
 ```
 
-T
+These are required options for sending emails
 ```
 smtp.server=YOUR_SMTP_SERVER
 smtp.user=YOUR_SMTP_USERNAME
 smtp.password=YOUR_SMTP_PASSWORD
-smtp.mail_from =SENDER_MAIL
+smtp.mail_from =YOUR_SMTP_MAIL
 ```
 
 You can add these additional options in the config for footer links in the email
 when new data request is sent:
 ```
-ckanext.requestdata.newsletter_url
-ckanext.requestdata.twitter_url
-ckanext.requestdata.contact_email
+ckanext.requestdata.newsletter_url=URL_TO_NEWSLETTER_OR_PAGE
+ckanext.requestdata.twitter_url=URL_TO_TWITTER_ACCOUNT
+ckanext.requestdata.contact_email=CONTACT_EMAIL
 ```
