@@ -14,6 +14,8 @@ To install ckanext-requestdata:
    config file (by default the config file is located at
    ``/etc/ckan/default/production.ini``).
 
+    ckan.plugins = stats text_view **requestdata**
+
 4. Restart CKAN. For example if you've deployed CKAN with Apache on Ubuntu:
 
      sudo service apache2 reload
@@ -22,8 +24,14 @@ To install ckanext-requestdata:
 ## Config Settings
 
 These are the required configuration options used by the extension:
+
+Set these flag to True only for Hdx portal
 ```
 hdx_portal = False
+```
+
+T
+```
 smtp.server=YOUR_SMTP_SERVER
 smtp.user=YOUR_SMTP_USERNAME
 smtp.password=YOUR_SMTP_PASSWORD
