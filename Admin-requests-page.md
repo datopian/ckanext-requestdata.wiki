@@ -2,14 +2,17 @@
 
 Link to admin request page can be found in admin home page as Requested data. From there admin can see all of the requests for data, for all of the datasets. The admin request page is divided in three section: New, Open and Archive. 
 
-### Filter datasets by organization
-
-### Filter datasets by maintainer
-
-
 ### New section
   
 In the new section admin can find all of the new requests divided per organization. From there admin can replay or decline the requests. If admin choose to replay, there is an option to attach file from where maintainer can attach resources. Also, there is option to filter the datasets by organization, and filter requests by maintainer.
+
+### Filter datasets by organization
+
+One option available to admin is to filter the datasets by organization. Admin can choose from which organization datasets will be displayed.
+
+### Filter datasets by maintainer
+
+Another option available to admin is to filter the datasets by maintainer. Admin can choose from which maintainer datasets will be displayed.
 
 ### Open section
 
