@@ -6,13 +6,13 @@ A user can indicate to the dataset maintainer their interest by selecting “Req
 
 # Why use ckanext-requestdata?
 
-* Let others know your data is available
-* Publish your dataset metadata without uploading any file(s). 
-* Once users request access, you can decide what to share
-* Perhaps your data contains personal identifiable information
+* Make others aware your data is available
+* Publish dataset metadata without uploading any file(s). 
+* Once a user requests access, you can decide what to share
+* Data may contain personal identifiable information
 * You may need to restrict access to sensitive data
 
-# How to request resources from metadata only dataset
+# How to request resources from a metadata only dataset
 
 For a metadata-only dataset, instead of the resources being available, an interested user can indicate to the dataset maintainer their interest by selecting “Request data”. 
 
