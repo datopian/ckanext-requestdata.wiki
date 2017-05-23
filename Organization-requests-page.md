@@ -2,7 +2,7 @@
 
 An organizations "Requested Data" page is located under the "Requested Data" tab from the organization home page.
 
-From here, organization admins can view all requests for datasets belonging to that organization. 
+From here organization admins can view all requests for datasets belonging to that organization. 
 
 The organization request page is divided in three section: New, Open and Archive. 
 
