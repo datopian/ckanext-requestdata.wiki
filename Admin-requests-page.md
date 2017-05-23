@@ -36,4 +36,4 @@ Here the option to filter datasets by maintainer is provided. Admins can decide 
 
 ### Download requests for metadata only datasets
 
-The admin is able to download all requests for each dataset in csv or json format. The downloaded file contains information about request for e.g. request messages, sender names, time data was requested or the state of the requested data.
+The admin is able to download all requests for each dataset in csv or json format. The downloaded file contains  request messages, sender names, time data was requested and the state of requested data.
