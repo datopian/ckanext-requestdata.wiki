@@ -1,22 +1,24 @@
-### Where to find organization requests page
+### Where to find an organizations request page
 
-Link to organization request page can be found in organization home page as Requested Data. From there organization admin can see all of the requests for data, for all of the datasets that belongs to a organization. The organization request page is divided in three section: New, Open and Archive. 
+The link to an organizations "request page" can be found in the organizations home page via the "Requested Data" tab. 
 
-### New section
+From here, organization admins can see all dataset requests for datasets belonging to that organization. The organization request page is divided in three section: New, Open and Archive. 
+
+### New
+   
+All new data requests are located in the "New" section. From here an organization administrator can reply to, or decline requests. If the admin chooses to reply to a request, the option to attach a file is also available.
+
+### Open
   
-In the new section organization admin can find all of the new requests for data. From there organization admin can replay or decline the requests. If organization admin choose to replay, there is an option to attach file from where maintainer can attach resources. Also, there is option to filter the datasets by maintainer.  
+After replying, the request is moved to the open section from where the organization admin can indicate if the dataset has been shared or remains pending.
+
+### Archive
+
+Counters in the Archive display how many times a dataset is requested, shared, rejected and replied to. By expanding the dataset panel, the organization administrator can also view all requests for that dataset and the status of the requests.
 
 ### Filter datasets by maintainer
 
-There is option available for organization admin to filter the datasets by maintainer. Organization admin can choose from which maintainer datasets will be displayed.
-
-### Open section
-  
-After replaying, the request is moved to the open section from where organization admin can choose if the dataset has been shared or not. 
-
-### Archive section
-  
-In the archive section organization admin can see all of the metadata only datasets that which data was requested. There are counters for how many times request was shared, rejected, requested and replied. Expanding the dataset panel organization admin can see all of the requests for that dataset and status of request.
+Here the option for organization administrators to filter datasets by maintainer is available. The admin can decide which maintainers datasets will be displayed.
 
 ### Ordering datasets
 
