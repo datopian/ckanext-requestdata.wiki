@@ -23,4 +23,4 @@ The maintainer of the dataset will be notified about the request, and can then d
 # Where maintainers can find requests for metadata only dataset
 
 There are user, organization and admin dashboards from where maintainers can perform actions on requested data.
-For more info check [Requests pages](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Requests-pages)
+For more info check the [Requests pages](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Requests-pages)
