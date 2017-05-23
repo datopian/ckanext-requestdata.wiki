@@ -11,7 +11,7 @@ The organization request page is divided into three sections: New, Open and Arch
 All new data requests are located under the "New" section. From here an organization administrator can reply, or decline requests. If the admin chooses to reply to a request they also have the option to attach a file.
 ### Open
   
-Once an admin replied to a request, the request is moved to the open section, where admins can indicate if the dataset has been shared or remains pending.
+Once an admin has replied to a request, the request moves to the open section where admins can indicate if the dataset has been shared or remains pending.
 
 ### Archive
 
