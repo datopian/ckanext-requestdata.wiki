@@ -1,4 +1,4 @@
-What is ckanext-requestdata
+What is ckanext-requestdata?
 
 This extension allows data maintainers to publish dataset metadata and makes users aware of the data availability without uploading the file(s). 
 
