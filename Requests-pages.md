@@ -1,4 +1,5 @@
 All requests made for a metadata only dataset are visible to the maintainers of that dataset. 
+
 The dashboards for requests are divided in three sections:
 * [User](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/User-requests-page)
 * [Organization](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Organization-requests-page)
