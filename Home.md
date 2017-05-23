@@ -2,7 +2,7 @@
 
 This extension allows data maintainers to publish dataset metadata and makes users aware of the data availability without uploading the file(s). 
 
-An interested user can indicate to the dataset maintainer their interest by selecting “Request data” on the dataset page and write a personalized message to the maintainer. Requests are managed by a new dashboard (seperate dashboards for users, organizations and system administrators), which show all requests grouped into "new requests", "open requests" and "archived requests". 
+A user can indicate to the dataset maintainer their interest by selecting “Request data” on the dataset page and send a personalized message to the maintainer. Requests are managed by a new dashboard (seperate dashboards for users, organizations and system administrators), which displays all requests grouped into "new requests", "open requests" and "archived requests". 
 
 # Why to use ckanext-requestdata
 
