@@ -8,7 +8,9 @@ The "My Requests" page is divided into three sections: New, Open and Archive
 
 ### New
 
-All new data requests are located under the "New" section and divided by organization. From here an administrator can reply or decline requests. If the admin chooses to reply to a request the option to attach a file is available. The option to filter datasets by organization and maintainer is also available.
+All new data requests are located under the "New" section and divided by organization. 
+
+From here an administrator can reply or decline requests. If the admin chooses to reply to a request the option to attach a file is available. The option to filter datasets by organization and maintainer is also available.
 
 ### Open
 
