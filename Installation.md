@@ -25,7 +25,7 @@ To install ckanext-requestdata:
 
 These are the required configuration options used by the extension:
 
-Set these flag to True only for Hdx portal
+Set flag to True only for HDX portal
 ```
 hdx_portal = False
 ```
@@ -39,7 +39,7 @@ smtp.mail_from =YOUR_SMTP_MAIL
 ```
 
 You can add these additional options in the config for footer links in the email
-when new data request is sent:
+when a new data request is sent:
 ```
 ckanext.requestdata.newsletter_url=URL_TO_NEWSLETTER_OR_PAGE
 ckanext.requestdata.twitter_url=URL_TO_TWITTER_ACCOUNT
