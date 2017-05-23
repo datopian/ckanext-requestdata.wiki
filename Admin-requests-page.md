@@ -14,7 +14,7 @@ From here an administrator can reply or decline requests. If the admin chooses t
 
 ### Open
 
-Once an admin has replied to a request, the request moves to the open section where admins can indicate if the dataset has been shared or remains pending.  
+Once an admin replies to a request, the request moves to the open section where admins can indicate if the dataset has been shared or remains pending.  
 
 ### Archive
  
