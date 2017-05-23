@@ -1,6 +1,6 @@
 ### Where to find an administrator requests page
 
-An admins requested data page is located under the "My Requests" tab from the admins home page.
+The administrator requested data page is located under the "My Requests" tab from the admins home page.
 
 From here admins can view requests for all datasets. 
 
