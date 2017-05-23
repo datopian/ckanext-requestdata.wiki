@@ -8,7 +8,7 @@ The organization request page is divided into three sections: New, Open and Arch
 
 ### New
    
-All new data requests are located under the "New" section. From here an organization administrator can reply or decline requests. If the admin chooses to reply to a request the option to attach a file is available.
+All new data requests are located under the "New" section. From here an organization administrator can reply, or decline requests. If the admin chooses to reply to a request the option to attach a file is available.
 
 ### Open
   
