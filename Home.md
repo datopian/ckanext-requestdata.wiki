@@ -1,7 +1,5 @@
 What is ckanext-requestdata
 
-![](https://sandpit.ckan.io/dataset/2976adb9-252d-4342-a165-c2311f740840/resource/7024c353-e4ed-41b8-ba59-82c479c3ccce/download/request-1.png)
-
 This extension allows data maintainers to publish dataset metadata and makes users aware of the data availability without uploading the file(s). 
 
 An interested user can indicate to the dataset maintainer their interest by selecting “Request data” on the dataset page and write a personalized message to the maintainer. Requests are managed by a new dashboard (seperate dashboards for users, organizations and system administrators), which show all requests grouped into "new requests", "open requests" and "archived requests". 
