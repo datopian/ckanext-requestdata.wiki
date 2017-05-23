@@ -4,16 +4,16 @@ The link to a user request page can be found in the users profile under **My req
 
 ### New
 
-All new data requests are located in the "New" section. From here, a maintainer can reply or decline requests. If user choose to reply, the option to attach a file is available. 
+All new data requests are located in the "New" section. From here a maintainer can reply to, or decline requests. If the user chooses to reply to the request, the option to attach a file is also available. 
 
 ### Open 
   
-After replying, the request is moved to the open section from where user can choose if the dataset has been shared or not. 
+After replying, the request is moved to the open section from where the maintainer can indicate if the dataset has been shared or not, or remains pending. 
 
 ### Archive
   
-The metadata only datasets that which data was requested. There are counters for how many times request was shared, rejected, requested and replied. Expanding the dataset panel user can see all of the requests for that dataset and status of request.
+Counters are shown for how many times a request is requested, shared, rejected and replied to. By expanding the dataset panel it is possible see all requests for that dataset and the status of requests.
 
 ### Ordering datasets
 
-There is an option for ordering the datasets by sharing rate, request rate, order by most recent and alphabetical ordering (ASC and DESC).
+The option for ordering datasets by the sharing rate, request rate, most recent, or alphabetical ordering (ASC and DESC) is available.
