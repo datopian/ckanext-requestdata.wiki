@@ -17,11 +17,11 @@ Once an admin has replied to a request, the request moves to the open section wh
 
 Counters in the archive display the amount of times a dataset has been requested, shared, rejected or replied to. 
 
-By expanding the dataset panel, the organization administrator can also view all requests for that dataset and the status of requests.
+By expanding the dataset panel, the organization administrator can also view all requests for that dataset and the status of the requests.
 
 ### Filter datasets by maintainer
 
-Here the option to filter datasets by maintainer is available. Admins can decide which maintainer datasets they wish to see.
+Here the option to filter datasets by maintainer is available. Admins can decide which maintainers datasets they wish to see.
 
 ### Ordering datasets
 
