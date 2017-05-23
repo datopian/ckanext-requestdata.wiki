@@ -1,6 +1,6 @@
 ### Where to find my requests page
 
-Link to user request page can be found in user profile as **My requests**. From there user can see all of the requests for data, for all of the datasets that he is maintainer. The user request page is divided in three section: New, Open and Archive.   
+The link to a user request page can be found in the users profile under **My requests**. From there, the user can see all requests for the datasets they maintain. The user request page is divided in three section: New, Open and Archive.   
 
 ### New section
 
