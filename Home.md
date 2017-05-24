@@ -14,13 +14,13 @@ A interested user can indicate to the dataset maintainer they they wish to acces
 
 # How to request resources from a metadata only dataset
 
-For a metadata-only dataset, instead of the resources being available, an interested user can indicate to the dataset maintainer their interest by selecting “Request data”. 
+For a metadata-only dataset, instead of the resource being available, an interested user can indicate to the dataset maintainer their interest by selecting “Request data”. 
 
 After adding their name, email and comments indicating why they are interested in this dataset, an alert is forwarded to the dataset maintainer. 
 
-The maintainer of the dataset will be notified about the request, and can then decide whether to share the data or reject the request.
+The maintainer of the dataset will be notified of the request, and can then decide whether to share the dataset or reject the request.
 
-# Where maintainers can find requests for metadata only dataset
+# Where can maintainers find requests for metadata only dataset
 
 There are user, organization and admin dashboards from where maintainers can perform actions on requested data.
 For more info check the [Requests pages](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Requests-pages)
