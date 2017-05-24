@@ -7,7 +7,7 @@ A interested user can indicate to the dataset maintainer they they wish to acces
 # Why use ckanext-requestdata?
 
 * Make others aware that your data is available
-* Publish dataset metadata without uploading any file(s)
+* Publish dataset metadata without uploading a file(s)
 * Once a user requests access, you can decide exactly what to share
 * Data may contain personal identifiable information
 * You may need to restrict access to sensitive data
