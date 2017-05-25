@@ -4,21 +4,29 @@ To install ckanext-requestdata:
 
 1. Activate your CKAN virtual environment, for example:
 
-     . /usr/lib/ckan/default/bin/activate
+```
+. /usr/lib/ckan/default/bin/activate
+```
 
 2. Install the ckanext-requestdata Python package into your virtual environment:
 
-     pip install ckanext-requestdata
+```
+pip install ckanext-requestdata
+```
 
 3. Add ``requestdata`` to the ``ckan.plugins`` setting in your CKAN
    config file (by default the config file is located at
    ``/etc/ckan/default/production.ini``).
 
-    ckan.plugins = stats text_view **requestdata**
+```
+ckan.plugins = stats text_view requestdata
+```
 
 4. Restart CKAN. For example if you've deployed CKAN with Apache on Ubuntu:
 
-     sudo service apache2 reload
+```
+sudo service apache2 reload
+```
 
 
 ## Config Settings
