@@ -18,7 +18,7 @@ Footer is the last sentence in message. Here you can add copyrights, links, disc
 
 You can use generic terms for the email template. Just surround one of the available terms in { } and they will be converted. e.g
 
-Hi {data_owner} will be displayed as > Hi Chris
+Hi {data_owner} will be displayed as Hi Chris
 
 ### Available terms for email template
 
@@ -27,4 +27,4 @@ Hi {data_owner} will be displayed as > Hi Chris
 * dataset: requested dataset title
 * message: comment field from data request form
 * organization: list of all organizations
-* email: email ad
+* email: email address from the data requester
