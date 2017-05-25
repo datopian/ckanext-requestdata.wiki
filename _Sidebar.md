@@ -4,4 +4,4 @@
     * [User requests page](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/User-requests-page)
     * [Organization requests page](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Organization-requests-page)
     * [Admin requests page](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Admin-requests-page)
-* [Email template](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Email-options)
+* [Email template](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Email-template)
