@@ -1,6 +1,6 @@
-### Where to find the "Email options" page
+### Where to find the "Email template" page
 
-Email options page is available only to system administrators. Administrator can find link to this page in admin section. Email options page is divided in three sections: Header, Body, Footer.
+Email template page is available only to system administrators. Administrator can find link to this page in admin section. Email options page is divided in three sections: Header, Body, Footer.
 
 ### Header
 
@@ -18,13 +18,13 @@ Footer is the last sentence in message. Here you can add copyrights, links, disc
 
 You can use generic terms for the email template. Just surround one of the available terms in { } and they will be converted. e.g
 
-> Hi {data_owner} will be displayed as Hi Chris
+Hi {data_owner} will be displayed as > Hi Chris
 
-Available terms:
+### Available terms for email template
 
-name: full name or user name of the requester
-data_owner: full name or user name of the data owner
-dataset: requested dataset title
-message: comment field from data request form
-organization: list of all organizations
-email: email ad
+* name: full name or user name of the requester
+* data_owner: full name or user name of the data owner
+* dataset: requested dataset title
+* message: comment field from data request form
+* organization: list of all organizations
+* email: email ad
