@@ -16,9 +16,9 @@ Footer is the last sentence in message. Here you can add copyrights, links, disc
 
 ### How to format email template
 
-You can use generic terms for the email template. Just surround one of the available terms in { } and they will be converted. e.g
+You can use generic terms for the email template. Just surround one of the available terms in **{ }** and they will be converted. e.g
 
-Hi {data_owner} will be displayed as Hi Chris
+Hi **{data_owner}** will be displayed as Hi Chris
 
 ### Available terms for email template
 
