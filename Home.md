@@ -16,13 +16,13 @@ Requests are managed by the dataset maintainer through new dashboards (seperate 
 
 # How to request resources from a metadata only dataset
 
-For a metadata-only dataset, instead of resources being made available, an interested user can indicate to the dataset maintainer their interest is datasets by selecting “Request data”. 
+For a metadata-only dataset, instead of resources being made immediately available, an interested user can indicate to the dataset maintainer their interest by selecting “Request data”. 
 
-After adding their name, email and comments indicating why they are interested in this dataset, an alert is forwarded to the dataset maintainer. 
+Once the interested user has entered their name, email and comments indicating why they are interested in this dataset, an alert is forwarded to the dataset maintainer. 
 
-The maintainer will be notified of the request through the GUI and via email, and can then decide whether to share the dataset or reject the request.
+The maintainer will be notified of the request by an alert through the UI and by email.
 
-# Where can maintainers find requests for metadata only dataset
+# Where can maintainers find requests for metadata only datasets
 
 There are seperate user, organization and admin dashboards from where maintainers can accept or decline requests.
 
