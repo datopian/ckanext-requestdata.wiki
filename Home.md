@@ -2,7 +2,7 @@
 
 The requestdata extension allows data maintainers to publish dataset metadata only, making users aware of a datasets existence without uploading the file(s). 
 
-An interested user can indicate to dataset maintainers their interest in accessing a dataset by selecting “Request data” on the dataset page. 
+An interested user can indicate their interest in accessing a dataset(s) to dataset maintainers by selecting “Request data” on the dataset page. 
 
 Requests are managed by the dataset maintainer through new dashboards (separate dashboards for users, organizations and system administrators) displaying all requests. Requests are grouped into "new requests", "open requests" and "archived requests". 
 
