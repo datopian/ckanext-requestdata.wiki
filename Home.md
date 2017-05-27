@@ -1,10 +1,10 @@
 # What is ckanext-requestdata?
 
-The requestdata extension allows data maintainers to publish dataset metadata only, making users aware of a datasets existence without uploading the file(s). 
+The requestdata extension allows data maintainers to publish a metadata only dataset, making users aware of a datasets existence without the need to upload the file(s). 
 
-An interested user can indicate their interest in accessing a dataset(s) to dataset maintainers by selecting “Request data” on the dataset page. 
+An interested user can indicate their interest in accessing full dataset(s) to a dataset maintainer by choosing “Request Data” on the dataset page. 
 
-Requests are managed by the dataset maintainer through new dashboards (separate dashboards for users, organizations and system adminis) displaying all requests. Requests are grouped into "new requests", "open requests" and "archived requests". 
+Requests are managed by dataset maintainers through new dashboards (separate dashboards for users, organizations and system adminis). Requests are grouped into "new requests", "open requests" and "archived requests". 
 
 # Why use ckanext-requestdata?
 
@@ -14,15 +14,15 @@ Requests are managed by the dataset maintainer through new dashboards (separate 
 * Data may contain personal identifiable information
 * You may need to restrict access to sensitive data
 
-# How to request resources from a metadata only dataset
+# How users request resources from a metadata only dataset
 
-For a metadata-only dataset, instead of resources being made immediately available, an user can indicate their interest to the dataset maintainer by selecting “Request data”. 
+For a metadata-only dataset, instead of resources being made immediately available, users can indicate their interest to the dataset maintainer by selecting “Request Data”. 
 
-The dataset maintainer is notified once the interested user has entered their name, email and comments explaining why they would like to access the dataset(s). 
+Dataset maintainers receive a request notification once an interested user enters their contact details and reasons why they would like to access the data. 
 
-The maintainer will be notified of the request by an alert through the UI and also by email.
+Maintainers are notified by email, and an alert through the UI.
 
-# Where can maintainers find requests for metadata only datasets
+# Where can maintainers manage metadata only dataset requests?
 
 There are seperate user, organization and admin dashboards from where maintainers can accept or decline requests.
 
