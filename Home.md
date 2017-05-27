@@ -1,6 +1,6 @@
 # What is ckanext-requestdata?
 
-The requestdata extension allows data maintainers to publish a metadata only dataset, making users aware of a datasets existence without the need to upload the file(s). 
+The requestdata extension allows data maintainers to publish metadata only datasets, making users aware a dataset is available without being required to upload the file(s). 
 
 An interested user can indicate their interest in accessing full dataset(s) to a dataset maintainer by choosing “Request Data” on the dataset page. 
 
