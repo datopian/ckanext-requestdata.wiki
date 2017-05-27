@@ -4,7 +4,7 @@ The requestdata extension allows data maintainers to publish dataset metadata on
 
 An interested user can indicate their interest in accessing a dataset(s) to dataset maintainers by selecting “Request data” on the dataset page. 
 
-Requests are managed by the dataset maintainer through new dashboards (separate dashboards for users, organizations and system administrators) displaying all requests. Requests are grouped into "new requests", "open requests" and "archived requests". 
+Requests are managed by the dataset maintainer through new dashboards (separate dashboards for users, organizations and system adminis) displaying all requests. Requests are grouped into "new requests", "open requests" and "archived requests". 
 
 # Why use ckanext-requestdata?
 
