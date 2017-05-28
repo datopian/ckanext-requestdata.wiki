@@ -16,11 +16,11 @@ Requests are managed by dataset maintainers through new dashboards (separate das
 
 # How users request resources from a metadata only dataset
 
-For a metadata-only dataset, instead of resources being made immediately available, users can indicate their interest to the dataset maintainer by selecting “Request Data”. 
+For a metadata-only dataset, instead of a data resources being made accessible, users can indicate their interest to the dataset maintainer by choosing “Request Data”. 
 
-Dataset maintainers receive a request notification once an interested user enters their contact details and reasons why they would like to access the data. 
+Dataset maintainers receive a request notification after an interested user has entered their contact details and request, detailing why they would like to access the data. 
 
-Maintainers are notified by email, and an alert through the UI.
+Maintainers are notified by email, as well as an alert through the UI.
 
 # Where can maintainers manage metadata only dataset requests?
 
