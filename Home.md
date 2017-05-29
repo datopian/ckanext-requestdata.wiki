@@ -1,6 +1,6 @@
 # What is ckanext-requestdata?
 
-The ckanext-requestdata extension introduces a new type of dataset in which access to data is by request. The dataset's metadata is published and searchable but it has no resources - no files are uploaded in the CKAN filestore and there are no URL links to externally hosted files. When a logged in CKAN user requests the data in the dataset, the maintainers are alerted and one of them can decide to accept or decline the request. These actions are performed in the maintainer's dashboard. Conversations between the requester and maintainer are purposely not recorded; only the information needed for dashboard statistics is stored ie. requested, replied, declined, shared. Organization and system administrators have overview dashboards.
+The ckanext-requestdata extension introduces a new type of dataset in which access to data is by request. The dataset's metadata is published and searchable but it has no resources - no files are uploaded in the CKAN filestore and there are no URL links to externally hosted files. When a logged in CKAN user requests the data in the dataset, the maintainers are alerted and one of them can decide to accept or decline the request. These actions are performed in the maintainer's dashboard. Conversations between the requester and maintainer are purposely not recorded; only the information needed for dashboard statistics is stored ie. requested, replied, declined, shared. Organisation and system administrators have overview dashboards.
 
 # Why use ckanext-requestdata?
 
@@ -8,7 +8,7 @@ The ckanext-requestdata extension introduces a new type of dataset in which acce
 * They would like to be in control of who accesses their data
 * Users need a way to discover the existence of sensitive data
 * They need a means to request it
-* All parties need a process by which requesst are made and accepted or declined
+* All parties need a process by which request are made and accepted or declined
 * Contributors and administrators need overview statistics about the requests
 
 # How do I create a metadata-only dataset?
