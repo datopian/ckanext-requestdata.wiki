@@ -4,22 +4,27 @@ The ckanext-requestdata extension introduces a new type of dataset in which acce
 
 # Why use ckanext-requestdata?
 
-* Make others aware that your data is available
-* Publish dataset metadata without uploading a file(s)
-* Once a user requests access, publishers can decide exactly what to share
-* Data may contain personal identifiable information
-* You may need to restrict access to sensitive data
+* Data contributors want to raise awareness of their sensitive data without publishing it
+* They would like to be in control of who accesses their data
+* Users need a way to discover the existence of sensitive data
+* They need a means to request it
+* All parties need a process by which requesst are made and accepted or declined
+* Contributors and administrators need overview statistics about the requests
 
-# How users request resources from a metadata only dataset
+# How do I create a metadata-only dataset?
 
-For a metadata-only dataset, instead of a data resources being made accessible, users can indicate their interest to the dataset maintainer by choosing “Request Data”. 
+The Add Dataset button brings up a dialog where a creator can choose between a full dataset (same as in base CKAN) and the new metadata-only dataset which has no resources. For metadata-only datasets, no files are uploaded in the CKAN filestore and there are no URL links to externally hosted files. The metadata is published and searchable in CKAN.
 
-Dataset maintainers receive a request notification after an interested user has entered their contact details and request, detailing why they would like to access the data. 
+# How do I request data for a metadata-only dataset?
 
-Maintainers are notified by email, as well as an alert through the UI.
+When a user discovers such a dataset, he/she can request it if logged in and will be invited to complete a simple form stating why they would like access . If the user is not logged in and clicks the Request Data button, he/she will be invited to register on the CKAN portal.
+
+When a logged in CKAN user requests the data in a dataset, the maintainers of that dataset are alerted by email and also in the CKAN UI if logged in.
 
 # Where can maintainers manage metadata only dataset requests?
 
-There are seperate user, organization and admin dashboards from where maintainers can accept or decline requests.
+One of the maintainers can decide to accept or decline the request. These actions are performed in the maintainer's dashboard in the portal. If there are no maintainers, the organisation administrators are alerted instead and one of them can respond through the organisation level dashboard. System administrators also have a dashboard.
+
+Conversations between the requester and maintainer or organisation administrator are purposely not recorded; only the information needed for dashboard statistics is stored. These statistics provide a useful overview for maintainers, organisation administrators and system administrators to keep track of how frequently data is requested, how often replies are sent, the number of requests declined and the frequency of sharing. Requests are grouped into New, Open requests and Archived requests for convenience.
 
 For more info check the [Requests pages](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Requests-pages)
