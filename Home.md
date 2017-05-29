@@ -10,7 +10,7 @@ Requests are managed by dataset maintainers through new dashboards (separate das
 
 * Make others aware that your data is available
 * Publish dataset metadata without uploading a file(s)
-* Once a user requests access, you can decide exactly what to share
+* Once a user requests access, publishers can decide exactly what to share
 * Data may contain personal identifiable information
 * You may need to restrict access to sensitive data
 
