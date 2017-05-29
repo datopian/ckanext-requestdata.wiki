@@ -23,8 +23,8 @@ When a logged in CKAN user requests the data in a dataset, the maintainers of th
 
 # Where can maintainers manage metadata only dataset requests?
 
-One of the maintainers can decide to accept or decline the request. These actions are performed in the maintainer's dashboard in the portal. If there are no maintainers, the organisation administrators are alerted instead and one of them can respond through the organisation level dashboard. System administrators also have a dashboard.
+One of the maintainers can decide to accept or decline the request. These actions are performed in the maintainer's dashboard in the portal. If there are no maintainers, the organization administrators are alerted instead and one of them can respond through the organization level dashboard. System administrators also have a dashboard.
 
-Conversations between the requester and maintainer or organisation administrator are purposely not recorded; only the information needed for dashboard statistics is stored. These statistics provide a useful overview for maintainers, organisation administrators and system administrators to keep track of how frequently data is requested, how often replies are sent, the number of requests declined and the frequency of sharing. Requests are grouped into New, Open requests and Archived requests for convenience.
+Conversations between the requester and maintainer or organization administrator are purposely not recorded; only the information needed for dashboard statistics is stored. These statistics provide a useful overview for maintainers, organization administrators and system administrators to keep track of how frequently data is requested, how often replies are sent, the number of requests declined and the frequency of sharing. Requests are grouped into New, Open requests and Archived requests for convenience.
 
 For more info check the [Requests pages](https://github.com/ViderumGlobal/ckanext-requestdata/wiki/Requests-pages)
